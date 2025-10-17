@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teachly - Demo App</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9fafb;
+      margin: 0;
+      padding: 20px;
+      color: #1f2937;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2563eb;
+    }
+    .course {
+      background: #eff6ff;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border-left: 4px solid #3b82f6;
+    }
+    .course h3 {
+      margin: 0 0 5px;
+      color: #1e40af;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Teachly - Online Learning</h1>
+    <div id="courses"></div>
+    <div class="footer">Teachly © 2025 | Empowering Learning Everywhere</div>
+  </div>
+
+  <script>
+    const courses = [
+      { title: 'Mathematics Fundamentals', teacher: 'Ms. Ndlovu', lessons: 12 },
+      { title: 'Introduction to English Grammar', teacher: 'Mr. Mokoena', lessons: 10 },
+      { title: 'Natural Sciences - Grade 8', teacher: 'Mrs. Daniels', lessons: 8 },
+      { title: 'Life Orientation Essentials', teacher: 'Mr. Khumalo', lessons: 6 }
+    ];
+
+    const container = document.getElementById('courses');
+    courses.forEach(c => {
+      const div = document.createElement('div');
+      div.className = 'course';
+      div.innerHTML = `<h3>${c.title}</h3><p><strong>Teacher:</strong> ${c.teacher}</p><p><strong>Lessons:</strong> ${c.lessons}</p>`;
+      container.appendChild(div);
+    });
+  </script>
+</body>
+</html>
